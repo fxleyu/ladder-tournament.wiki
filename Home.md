@@ -1,3 +1,3 @@
 Welcome to the ladder-tournament wiki!
 
-- [ZooKeeper](/Zookeeper)
+- [ZooKeeper](https://github.com/fxleyu/ladder-tournament/wiki/ZooKeeper)
