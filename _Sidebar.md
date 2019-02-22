@@ -1,1 +1,1 @@
-[垃圾收集(Garbage Collection, GC)](https://github.com/fxleyu/ladder-tournament/wiki/GC/_edit)
+[垃圾收集(GC)](https://github.com/fxleyu/ladder-tournament/wiki/GC/_edit)
